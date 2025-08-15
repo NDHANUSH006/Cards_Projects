@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards 3</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 100vw;
+            height: 100vh;
+            min-height: 980px;
+            background-color: #00DBDE;
+            background-image: linear-gradient(90deg, #0b46b5 0%, #FC00FF 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            height: 450px;
+            width: 500px;
+            background-color: white;
+            display: flex;
+            position: relative;
+        }
+
+        img {
+            display: flex;
+            justify-content: right;
+            height: 450px;
+            width: 400px;
+        }
+
+        .leftBox {
+            background-color: #610522;
+            padding: 4.3rem;
+            color: whitesmoke;
+            /* justify-content: center; */
+            display: flex;
+            flex-direction: column;
+            row-gap: 50px;
+
+        }
+
+        .contentBox {
+            row-gap: 33px;
+            /* text-align: center; */
+            align-items: center;
+        }
+
+        .likeBox {
+            /* width: 75%;
+            margin: auto; */
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            /* gap: 65px; */
+            /* align-items: end; */
+            margin-top: 40px;
+        }
+
+        #number{
+            font-size: 1.7rem;
+            font-weight: bold;
+        }
+        #unit{
+            font-size: smaller;
+        }
+        
+        h1{
+            font-weight: 1.7rem;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card">
+            <div class="leftBox">
+                <h1>Get insights that help your business grow</h1>
+
+                <div class="contentBox">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, adipisci voluptatum! Provident
+                        ullam ipsum nisi repellendus earum perspiciatis quibusdam.</p>
+                </div>
+
+                <div class="likeBox">
+                    <div>
+                        <div id="number">
+                            10K+
+                        </div>
+                        <div id="unit">
+                            Comments
+                        </div>
+                    </div>
+                    <div>
+                        <div id="number">
+                            214
+                        </div>
+                        <div id="unit">
+                           Paid Users
+                        </div>
+                    </div>
+                    <div>
+                        <div id="number">
+                            12M+
+                        </div>
+                        <div id="unit">
+                            Views
+                        </div>
+                    </div>
+
+                </div>
+                
+
+            </div>
+        </div>
+        <div class="rightBox">
+            <img src="game.jpg" alt="Games">
+        </div>
+
+    </div>
+
+</body>
+
+</html>
